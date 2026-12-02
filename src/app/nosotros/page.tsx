@@ -1,10 +1,7 @@
-
-import {
-  FaTooth,
-  FaBullseye,
-  FaEye,
-  FaHeart,
-} from "react-icons/fa";
+import { FaTooth } from "react-icons/fa";
+import Image from "next/image";
+// Iconos reservados para misión, visión y valores.
+// import { FaBullseye, FaEye, FaHeart } from "react-icons/fa";
 
 function Nosotros() {
   return (
@@ -31,41 +28,79 @@ function Nosotros() {
 
         </div>
 
-        {/* QUIÉNES SOMOS - CUADRO MÁS GRANDE */}
-        <div className="bg-white rounded-2xl shadow-md border border-blue-50 px-8 py-8 lg:px-14 lg:py-10 mb-6">
+        {/* CONTENEDOR PRINCIPAL */}
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,35fr)_minmax(0,65fr)] gap-6 items-stretch">
 
-          <div className="flex flex-col items-center text-center">
+          {/* LADO IZQUIERDO - QUIÉNES SOMOS */}
+          <div className="bg-white rounded-2xl shadow-md border border-blue-50 px-8 py-8 lg:px-10 lg:py-10">
 
-            {/* ICONO */}
-            <div className="w-16 h-16 bg-blue-50 rounded-xl flex items-center justify-center mb-4">
-              <FaTooth className="text-[#03399e] text-3xl" />
+            <div className="flex flex-col items-center justify-center text-center h-full">
+
+              {/* ICONO */}
+              <div className="w-16 h-16 bg-blue-50 rounded-xl flex items-center justify-center mb-4">
+                <FaTooth className="text-[#03399e] text-3xl" />
+              </div>
+
+              {/* TÍTULO */}
+              <h2 className="text-3xl lg:text-[34px] font-bold text-[#03399e] mb-5">
+                ¿Quiénes somos?
+              </h2>
+
+              {/* TEXTO */}
+              <p className="text-gray-500 text-lg lg:text-[18px] leading-[1.8]">
+                La Clínica Dental Dra. Ingrid Abreu es un centro
+                odontológico comprometido con el cuidado de la
+                salud bucodental de nuestros pacientes.
+                Nuestro propósito es ofrecer tratamientos
+                odontológicos de calidad, brindando una atención
+                profesional, personalizada y humana.
+                Trabajamos para que cada paciente se sienta
+                cómodo, seguro y confiado, ofreciendo soluciones
+                que contribuyan a mejorar su salud y bienestar.
+              </p>
+
             </div>
 
-            {/* TÍTULO */}
-            <h2 className="text-3xl lg:text-[34px] font-bold text-[#03399e] mb-5">
-              ¿Quiénes somos?
-            </h2>
+          </div>
 
-            {/* TEXTO MÁS GRANDE */}
-            <p className="text-gray-500 text-lg lg:text-[18px] leading-[1.7] max-w-7xl">
-              La Clínica Dental Dra. Ingrid Abreu es un centro
-              odontológico comprometido con el cuidado de la
-              salud bucodental de nuestros pacientes.
-              Nuestro propósito es ofrecer tratamientos
-              odontológicos de calidad, brindando una atención
-              profesional, personalizada y humana.
-              Trabajamos para que cada paciente se sienta
-              cómodo, seguro y confiado, ofreciendo soluciones
-              que contribuyan a mejorar su salud y bienestar.
-            </p>
+        {/* LADO DERECHO - IMÁGENES */}
+          <div className="grid grid-cols-2 gap-5 min-w-0">
+
+            {/* IMAGEN 1 */}
+            <div className="relative w-full aspect-[3/4] bg-white rounded-2xl shadow-md overflow-hidden">
+
+              <Image
+                src="/mision.png"
+                alt="Clínica Dental - Misión"
+                fill
+                className="object-contain"
+                sizes="(max-width: 1024px) 50vw, 30vw"
+              />
+
+            </div>
+
+            {/* IMAGEN 2 */}
+            <div className="relative w-full aspect-[3/4] bg-white rounded-2xl shadow-md overflow-hidden">
+
+              <Image
+                src="/deberes.png"
+                alt="Clínica Dental - Deberes"
+                fill
+                className="object-contain"
+                sizes="(max-width: 1024px) 50vw, 30vw"
+              />
+
+            </div>
 
           </div>
+
         </div>
 
-        {/* MISIÓN, VISIÓN Y VALORES */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 items-start">
+        {/* MISIÓN, VISIÓN Y VALORES - RESERVADO PARA DESPUÉS */}
 
-          {/* MISIÓN */}
+        {/*
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 items-start mt-6">
+
           <div className="bg-white rounded-2xl shadow-md border border-gray-100 px-6 py-6 text-center flex flex-col items-center hover:shadow-xl transition-all duration-300">
 
             <div className="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center mb-3">
@@ -89,7 +124,6 @@ function Nosotros() {
 
           </div>
 
-          {/* VISIÓN */}
           <div className="bg-white rounded-2xl shadow-md border border-gray-100 px-6 py-6 text-center flex flex-col items-center hover:shadow-xl transition-all duration-300">
 
             <div className="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center mb-3">
@@ -110,7 +144,6 @@ function Nosotros() {
 
           </div>
 
-          {/* VALORES */}
           <div className="bg-white rounded-2xl shadow-md border border-gray-100 px-6 py-6 text-center flex flex-col items-center hover:shadow-xl transition-all duration-300">
 
             <div className="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center mb-3">
@@ -134,6 +167,7 @@ function Nosotros() {
           </div>
 
         </div>
+        */}
 
       </div>
     </section>

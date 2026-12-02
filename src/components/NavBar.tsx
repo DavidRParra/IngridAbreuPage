@@ -30,33 +30,60 @@ function NavBar({ menuAbierto, setMenuAbierto }: NavBarProps) {
       {/* BARRA HORIZONTAL SUPERIOR */}
       <nav className="relative col-span-full flex justify-between items-center gap-4 p-4 bg-white shadow-md z-20">
 
-        {/* LOGO Y NOMBRE */}
-        <div className="flex items-center gap-4 min-w-0">
+      {/* LOGO Y NOMBRE */}
+<div className="flex items-center gap-4 min-w-0">
+
+  <Link
+    href="/"
+    className="flex items-center gap-2 font-semibold text-[1.3rem] md:text-[1.8rem] min-w-0"
+  >
+
+    {/* LOGO DEL DIENTE */}
+    <div className="relative group">
+
+      <Image
+        src="/dientelogo.png"
+        alt="Logo de la clínica"
+        width={150}
+        height={50}
+        className="object-contain w-[5rem] cursor-pointer"
+      />
+
+      {/* INFORMACIÓN FLOTANTE */}
+      <div className="absolute top-full left-0 mt-4 w-[28rem] max-w-[85vw] bg-white/90 backdrop-blur-md rounded-xl shadow-xl p-6 z-50 opacity-0 invisible -translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 pointer-events-none">
+
+        <div className="flex flex-col items-center text-center gap-3">
 
           <Image
             src="/IngridAbreu.jpg"
-            alt="Logo de la Clínica Dental Dra. Ingrid Abreu"
+            alt="Dra. Ingrid Abreu"
             width={150}
             height={150}
-            className="object-contain w-[5rem] md:w-[7rem] rounded-full hidden sm:block"
+            className="w-[12rem] h-[12rem] object-cover rounded-full"
           />
 
-          <Link
-            href="/"
-            className="flex items-center gap-2 font-semibold text-[1.3rem] md:text-[1.8rem] min-w-0"
-          >
-            <Image
-              src="/ClinicaDentalIngrid_Icon.png"
-              alt="Logo de la Clínica Dental Dra. Ingrid Abreu"
-              width={150}
-              height={50}
-              className="object-contain w-[3rem] hidden md:block"
-            />
+          <h3 className="text-[#03399e] text-[1.8rem] font-bold">
+            Dra. Ingrid Abreu
+          </h3>
 
-            <p>Clinica Dental Dra. Ingrid Abreu</p>
-          </Link>
+          <p className="text-gray-600 text-[1.3rem] font-normal leading-relaxed">
+            Comprometida con la salud bucal y el bienestar
+            de sus pacientes, ofreciendo una atención
+            odontológica personalizada, profesional y
+            de calidad.
+          </p>
 
         </div>
+
+      </div>
+
+    </div>
+
+    <p>Clinica Dental Dra. Ingrid Abreu</p>
+
+  </Link>
+
+</div>
 
         {/* TELÉFONO Y CITAS */}
         <div className="flex items-center gap-3 md:gap-5 shrink-0">
@@ -114,10 +141,10 @@ function NavBar({ menuAbierto, setMenuAbierto }: NavBarProps) {
         <nav
           id="menu-lateral"
           aria-label="Menú lateral"
-          className="w-full min-w-0 bg-[#03399e] text-white border-r border-[#002b7a]"
+          className="w-full min-w-0 bg-[#03399e] text-white border-r border-[#002b7a] animate-[desplegarMenu_0.2s_ease-in-out]"
         >
 
-          <ul className="flex flex-col gap-5 px-5 pb-5 pt-[5rem] text-[1.5rem]">
+         <ul className="flex flex-col gap-5 px-5 pb-5 pt-[7.5rem] text-[1.5rem]">
 
             {/* BUSCADOR */}
             <li className="flex items-center gap-3 border border-white/50 rounded-full px-4 py-3 bg-white/10">
