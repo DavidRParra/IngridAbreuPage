@@ -38,8 +38,8 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="w-full">
-      <section className="relative w-full h-[550px] md:h-[650px] lg:h-[740px] overflow-hidden bg-[#f7f8fc]">
+    <div className="flex h-full w-full flex-col">
+      <section className="relative w-full flex-1 min-h-[550px] md:min-h-[650px] lg:min-h-[740px] overflow-hidden bg-[#f7f8fc]">
 
         {/* Imágenes que cambian cada 5 segundos */}
         {imagenes.map((imagen, index) => (
@@ -118,6 +118,6 @@ export default function Home() {
         </div>
 
       </section>
-    </main>
+    </div>
   );
 }

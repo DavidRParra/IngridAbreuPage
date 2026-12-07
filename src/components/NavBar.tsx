@@ -3,6 +3,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { Great_Vibes } from "next/font/google";
 import {
   FaChevronDown,
   FaPhone,
@@ -13,6 +14,12 @@ import {
   FaBars,
   FaTimes,
 } from "react-icons/fa";
+
+const greatVibes = Great_Vibes({
+  subsets: ["latin"],
+  weight: "400",
+  display: "swap",
+});
 
 type NavBarProps = {
   menuAbierto: boolean;
@@ -28,15 +35,15 @@ function NavBar({ menuAbierto, setMenuAbierto }: NavBarProps) {
     <div className="contents">
 
       {/* BARRA HORIZONTAL SUPERIOR */}
-      <nav className="relative col-span-full flex justify-between items-center gap-4 p-4 bg-white shadow-md z-20">
+    <nav className="relative col-span-full flex justify-between items-center gap-4 p-4 bg-white shadow-md z-20">
 
       {/* LOGO Y NOMBRE */}
-<div className="flex items-center gap-4 min-w-0">
+    <div className="flex items-center gap-4 min-w-0">
 
-  <Link
-    href="/"
-    className="flex items-center gap-2 font-semibold text-[1.3rem] md:text-[1.8rem] min-w-0"
-  >
+      <Link
+        href="/"
+        className="flex items-center gap-2 font-semibold text-[1.3rem] md:text-[1.8rem] min-w-0"
+      >
 
     {/* LOGO DEL DIENTE */}
     <div className="relative group">
@@ -46,12 +53,15 @@ function NavBar({ menuAbierto, setMenuAbierto }: NavBarProps) {
         alt="Logo de la clínica"
         width={150}
         height={50}
-        className="object-contain w-[5rem] cursor-pointer"
+        className="object-contain w-[6rem] cursor-pointer"
       />
 
       {/* INFORMACIÓN FLOTANTE */}
-      <div className="absolute top-full left-0 mt-4 w-[28rem] max-w-[85vw] bg-white/90 backdrop-blur-md rounded-xl shadow-xl p-6 z-50 opacity-0 invisible -translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 pointer-events-none">
-
+     {/* INFORMACIÓN FLOTANTE */}
+      <Link
+        href="/doctora"
+        className="absolute top-full left-0 mt-4 w-[28rem] max-w-[85vw] bg-white/90 backdrop-blur-md rounded-xl shadow-xl p-6 z-50 opacity-0 invisible -translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 cursor-pointer before:absolute before:inset-x-0 before:-top-4 before:h-4"
+      >
         <div className="flex flex-col items-center text-center gap-3">
 
           <Image
@@ -74,16 +84,27 @@ function NavBar({ menuAbierto, setMenuAbierto }: NavBarProps) {
           </p>
 
         </div>
+      </Link>
 
-      </div>
+        </div>
+
+        <div className="flex flex-col items-center justify-center gap-[3px]">
+
+          <span className="text-[1rem] md:text-[1.2rem] font-semibold tracking-[0.30em] text-black leading-none">
+            CLÍNICA DENTAL
+          </span>
+
+          <span
+            className={`${greatVibes.className} text-[2.6rem] md:text-[3.2rem] font-normal text-[#03399e] whitespace-nowrap leading-none`}
+          >
+            Dra. Ingrid Abreu
+          </span>
+
+        </div>
+
+      </Link>
 
     </div>
-
-    <p>Clinica Dental Dra. Ingrid Abreu</p>
-
-  </Link>
-
-</div>
 
         {/* TELÉFONO Y CITAS */}
         <div className="flex items-center gap-3 md:gap-5 shrink-0">
@@ -146,9 +167,8 @@ function NavBar({ menuAbierto, setMenuAbierto }: NavBarProps) {
 
          <ul className="flex flex-col gap-5 px-5 pb-5 pt-[7.5rem] text-[1.5rem]">
 
-            {/* BUSCADOR */}
+        {/*
             <li className="flex items-center gap-3 border border-white/50 rounded-full px-4 py-3 bg-white/10">
-
               <FaSearch className="text-white shrink-0" />
 
               <input
@@ -157,9 +177,8 @@ function NavBar({ menuAbierto, setMenuAbierto }: NavBarProps) {
                 aria-label="Buscar"
                 className="w-full min-w-0 outline-none text-[1.5rem] bg-transparent text-white placeholder:text-white/70"
               />
-
             </li>
-
+            */}
             {/* INICIO */}
             <li>
               <Link
@@ -314,8 +333,20 @@ function NavBar({ menuAbierto, setMenuAbierto }: NavBarProps) {
                 Nosotros
               </Link>
             </li>
-
+        
             {/* SEPARADOR */}
+            <li className="border-t border-white/25" />
+
+         {/*  Nuestra Doctora*/}
+           <Link
+            href="/doctora"
+            className="flex items-center gap-3 py-3 font-semibold text-white"
+          >
+            Nuestra Doctora
+          </Link>
+
+
+        {/* SEPARADOR */}
             <li className="border-t border-white/25" />
 
             {/* UBICACIÓN */}

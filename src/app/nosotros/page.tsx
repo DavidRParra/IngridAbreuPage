@@ -37,9 +37,13 @@ function Nosotros() {
             <div className="flex flex-col items-center justify-center text-center h-full">
 
               {/* ICONO */}
-              <div className="w-16 h-16 bg-blue-50 rounded-xl flex items-center justify-center mb-4">
-                <FaTooth className="text-[#03399e] text-3xl" />
-              </div>
+             <div className="w-28 h-28 flex items-center justify-center mb-4">
+              <img
+                src="/Diente.jpg"
+                alt="Diente sonriente"
+                className="w-full h-full object-contain"
+              />
+            </div>
 
               {/* TÍTULO */}
               <h2 className="text-3xl lg:text-[34px] font-bold text-[#03399e] mb-5">
@@ -47,7 +51,7 @@ function Nosotros() {
               </h2>
 
               {/* TEXTO */}
-              <p className="text-gray-500 text-lg lg:text-[18px] leading-[1.8]">
+              <p className="text-gray-700 text-lg lg:text-[18px] leading-[1.8] font-bold">
                 La Clínica Dental Dra. Ingrid Abreu es un centro
                 odontológico comprometido con el cuidado de la
                 salud bucodental de nuestros pacientes.
@@ -70,7 +74,7 @@ function Nosotros() {
             <div className="relative w-full aspect-[3/4] bg-white rounded-2xl shadow-md overflow-hidden">
 
               <Image
-                src="/mision.png"
+                src="/mision-vision-valores.png"
                 alt="Clínica Dental - Misión"
                 fill
                 className="object-contain"
@@ -83,7 +87,7 @@ function Nosotros() {
             <div className="relative w-full aspect-[3/4] bg-white rounded-2xl shadow-md overflow-hidden">
 
               <Image
-                src="/deberes.png"
+                src="/deberes-y-derechos.png"
                 alt="Clínica Dental - Deberes"
                 fill
                 className="object-contain"
