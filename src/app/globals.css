@@ -8,8 +8,6 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -19,15 +17,58 @@
   }
 }
 
-html{
+/* CONFIGURACIÓN GENERAL */
+
+html {
   font-size: 62.5%;
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
+  width: 100%;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
+
+/* EVITAR PROBLEMAS DE DIMENSIONES */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* IMÁGENES RESPONSIVE */
+
+img,
+video {
+  max-width: 100%;
+}
+
+/* FORMULARIOS RESPONSIVE */
+
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+/* EVITAR ZOOM AUTOMÁTICO EN FORMULARIOS DE IOS */
+
+@media (max-width: 767px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+/* ANIMACIÓN DEL MENÚ LATERAL */
 
 @keyframes desplegarMenu {
   from {

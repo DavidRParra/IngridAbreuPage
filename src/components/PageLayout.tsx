@@ -8,20 +8,29 @@ function PageLayout({ children }: { children: React.ReactNode }) {
 
   return (
     <div
-      className={`grid flex-grow min-w-0 grid-cols-1 ${
-        menuAbierto
-          ? "grid-rows-[auto_auto_1fr] md:grid-rows-[auto_1fr] md:grid-cols-[25rem_minmax(0,1fr)]"
-          : "grid-rows-[auto_1fr] md:grid-cols-1"
-      }`}
+      className={`
+        grid flex-1 w-full min-w-0
+        grid-cols-1
+        grid-rows-[auto_1fr]
+        ${
+          menuAbierto
+            ? "lg:grid-cols-[25rem_minmax(0,1fr)]"
+            : "lg:grid-cols-1"
+        }
+      `}
     >
+
+      {/* BARRA DE NAVEGACIÓN */}
       <NavBar
         menuAbierto={menuAbierto}
         setMenuAbierto={setMenuAbierto}
       />
 
-      <main className="min-w-0">
+      {/* CONTENIDO PRINCIPAL */}
+      <main className="flex flex-col w-full min-w-0 min-h-0">
         {children}
       </main>
+
     </div>
   );
 }
