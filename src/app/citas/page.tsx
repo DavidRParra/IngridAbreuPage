@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+
 import {
   FaArrowRight,
   FaRegUser,
@@ -380,11 +381,9 @@ export default function ContactoPage() {
             {/* INFORMACIÓN DE WHATSAPP */}
             <div className="flex items-center justify-center gap-2 text-center">
 
-              <FaWhatsapp className="shrink-0 text-[1.8rem] text-[#25D366]" />
+             
 
-              <p className="text-[1.2rem] sm:text-[1.4rem] md:text-lg text-gray-500 leading-relaxed">
-                Continúa tu solicitud por WhatsApp.
-              </p>
+              
 
             </div>
 
