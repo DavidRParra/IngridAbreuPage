@@ -1,9 +1,12 @@
+
 module.exports = {
   apps : [{
-    // Configuración para el entorno de PRODUCCIÓN
-    name: "Clinica-Ingrid-Abreu", // Nombre del proceso en PM2
-    script: "npm",                    // Usamos npm para ejecutar el script
-    args: "run start",                // El comando "npm run start"
+    name: "Clinica-Ingrid-Abreu",
+    script: "npm",
+    args: "run start",
     env: {
       NODE_ENV: "production",
-      PORT: 30
+      PORT: 3030,
+    },
+  }]
+};
